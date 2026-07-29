@@ -6,7 +6,10 @@
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
-/[Bb]uild/
+# This repository is the deployable WebGL export, so its Build directory
+# contains required runtime assets and must be committed for GitHub Pages.
+# /[Bb]uild/
+/[Bb]uild/*.gz
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/

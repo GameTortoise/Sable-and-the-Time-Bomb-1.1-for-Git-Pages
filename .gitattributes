@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Unity WebGL runtime assets are binary. GitHub Pages does not serve Git LFS
+# pointer files as game assets, so keep these in regular Git.
+*.data binary
+*.wasm binary
