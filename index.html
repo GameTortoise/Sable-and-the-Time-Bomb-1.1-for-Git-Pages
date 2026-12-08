@@ -9,7 +9,7 @@
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
-      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
+      <canvas id="unity-canvas" width=960 height=540 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
         <div id="unity-logo"></div>
         <div id="unity-progress-bar-empty">
@@ -55,15 +55,13 @@
       var loaderUrl = buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.loader.js";
       var config = {
         arguments: [],
-        // GitHub Pages cannot configure Content-Encoding for Unity's
-        // precompressed .gz files, so this deployment uses uncompressed assets.
-        dataUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.data",
-        frameworkUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.framework.js",
-        codeUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.wasm",
+        dataUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.data.gz",
+        frameworkUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.framework.js.gz",
+        codeUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.wasm.gz",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "CamCo Games",
         productName: "Sable and The Time Bomb",
-        productVersion: "1.0",
+        productVersion: "1.1",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -107,7 +105,7 @@
       } else {
         // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
         canvas.style.width = "960px";
-        canvas.style.height = "600px";
+        canvas.style.height = "540px";
       }
 
       document.querySelector("#unity-loading-bar").style.display = "block";
