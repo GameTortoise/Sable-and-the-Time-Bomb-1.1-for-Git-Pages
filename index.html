@@ -55,9 +55,10 @@
       var loaderUrl = buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.data.gz",
-        frameworkUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.framework.js.gz",
-        codeUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.wasm.gz",
+        // Serve the uncompressed export on GitHub Pages.
+        dataUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.data",
+        frameworkUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.framework.js",
+        codeUrl: buildUrl + "/Sable and the Time Bomb 1.1 for Git Pages.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "CamCo Games",
         productName: "Sable and The Time Bomb",
